@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.8.2
+
+### Other
+
+* Upgrade `puppeteer` to 26.x (Chrome 158)
+
 ## 1.8.1
 
 ### Other
